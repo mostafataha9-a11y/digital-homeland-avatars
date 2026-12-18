@@ -1,0 +1,16 @@
+{
+  "section": "villain_avatars",
+  "title": "أفتارات الشر / ألعاب",
+  "avatars": [
+    {
+      "id": "horned-skull-01",
+      "name": "Horned Skull Warden",
+      "nameAr": "حارس الجمجمة ذات القرون",
+      "category": "mythic",
+      "tier": "Boss",
+      "fileName": "horned_skull_mask_orange_suit_avatar.glb",
+      "rigged": true,
+      "url": "https://cdn.jsdelivr.net/gh/mostafataha9-a11y/digital-homeland-avatars@main/horned_skull_mask_orange_suit_avatar.glb"
+    }
+  ]
+}
