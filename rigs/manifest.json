@@ -1,0 +1,17 @@
+{
+  "section": "body_rigs",
+  "title": "هيكل الجسم / العظام (Armature & Rigs)",
+  "rigs": [
+    {
+      "id": "mh-game-engine-01",
+      "name": "MakeHuman Game Engine Rig",
+      "nameAr": "هيكل ميك هيومن القياسي للألعاب",
+      "skeletonType": "GameEngine",
+      "bonesCount": 53,
+      "source": "MakeHuman",
+      "upAxis": "+Y",
+      "fileName": "base_game_engine_rig.glb",
+      "url": "https://cdn.jsdelivr.net/gh/mostafataha9-a11y/digital-homeland-avatars@main/rigs/glb/base_game_engine_rig.glb"
+    }
+  ]
+}
